@@ -1,0 +1,18 @@
+# Compiled UT2004 package
+*.u
+*.ucl
+*.int
+
+# Log files
+*.log
+*.log.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Viewer - user radar map images (add your own, don't commit)
+viewer/radarmaps/*.jpg
+viewer/radarmaps/*.jpeg
+viewer/radarmaps/*.png
+!viewer/radarmaps/.gitkeep
